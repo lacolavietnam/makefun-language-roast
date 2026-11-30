@@ -1,0 +1,1 @@
+JavaScript: 0.1 + 0.2 starts an argument, typeof NaN is a number, and every bug is fixed by installing one more package.
